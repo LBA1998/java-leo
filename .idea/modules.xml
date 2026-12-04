@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/calculadora/calculadora.iml" filepath="$PROJECT_DIR$/calculadora/calculadora.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/java-leo.iml" filepath="$PROJECT_DIR$/.idea/java-leo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/validador/validador.iml" filepath="$PROJECT_DIR$/validador/validador.iml" />
     </modules>
   </component>
 </project>
