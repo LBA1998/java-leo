@@ -1,11 +1,9 @@
-import logicaValidador.LogicaValidador;
+import guiValidador.GuiValidador;
 
 public class Main {
     public static void main(String[] args) {
 
-        LogicaValidador log = new LogicaValidador();
-
-        log.validador("tu tio");
-
+        GuiValidador gui = new GuiValidador();
+        gui.start();
     }
 }
